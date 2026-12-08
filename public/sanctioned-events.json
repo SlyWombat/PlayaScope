@@ -3,15 +3,13 @@
     "directory": "https://burningman.org/global-events-groups/find-a-burning-man-event/",
     "extra": "public/sanctioned-extra.json"
   },
-  "scrapedAt": "2026-12-01T04:20:32.448Z",
+  "scrapedAt": "2026-12-08T03:16:12.947Z",
   "counts": {
-    "directory": 9,
+    "directory": 7,
     "extra": 11,
-    "merged": 19
+    "merged": 17
   },
   "events": [
-    "Sydney Decompression",
-    "Salt Lake City Burning Man Community Forum",
     "Las Vegas Burning Man Community Forum",
     "Burn2 Winter Burn (Tentative Dates)",
     "Kiwiburn",
