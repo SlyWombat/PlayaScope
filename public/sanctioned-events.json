@@ -3,14 +3,13 @@
     "directory": "https://burningman.org/global-events-groups/find-a-burning-man-event/",
     "extra": "public/sanctioned-extra.json"
   },
-  "scrapedAt": "2026-12-08T03:16:12.947Z",
+  "scrapedAt": "2026-12-15T11:04:15.773Z",
   "counts": {
-    "directory": 7,
+    "directory": 6,
     "extra": 11,
-    "merged": 17
+    "merged": 16
   },
   "events": [
-    "Las Vegas Burning Man Community Forum",
     "Burn2 Winter Burn (Tentative Dates)",
     "Kiwiburn",
     "Witch's Tit (Tentative Dates)",
